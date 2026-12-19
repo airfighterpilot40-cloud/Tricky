@@ -1,0 +1,6 @@
+{
+  "name": "TrickyBird",
+  "description": "Browser-based web proxy that opens public websites and searches inside a single encoded tab—no app, no VPN, no account required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
